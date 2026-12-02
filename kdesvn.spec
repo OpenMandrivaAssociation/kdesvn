@@ -4,7 +4,7 @@ Version:	2.1.0
 Release:	1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
-Url:		https://kdesvn.alwins-world.de/
+Url:		https://invent.kde.org/sdk/kdesvn
 Source0:	http://download.kde.org/stable/%{name}/%{version}/%{name}-%{version}.tar.xz
 # dropped (no longer applies): Patch0:		kdesvn-2.1.0-qt-5.13.patch
 BuildRequires:	pkgconfig(uuid)
